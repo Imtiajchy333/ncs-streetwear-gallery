@@ -1,0 +1,6 @@
+{
+  "name": "Shirtology Premium Streetwear",
+  "description": "An interactive premium T-shirt brand and streetwear storefront for Shirtology BD, featuring compact combed cotton, custom drop shoulder cuts, and dynamic merchant tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
